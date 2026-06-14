@@ -1,0 +1,20 @@
+# 数据库连接配置模板
+# 复制此文件为 db_config.properties 并填入实际密码
+# 不要将 db_config.properties 提交到 git
+
+db.host=localhost
+db.port=3306
+db.name=equipment_booking
+
+# 查询用户（仅 SELECT 权限）
+query.user=query_user
+query.password=your_query_password
+
+# 数据修改用户（SELECT、INSERT、UPDATE、DELETE 权限）
+data.user=data_user
+data.password=your_data_password
+
+# JDBC 选项
+jdbc.useSSL=false
+jdbc.timezone=Asia/Shanghai
+jdbc.encoding=UTF-8
